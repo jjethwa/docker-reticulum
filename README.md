@@ -70,4 +70,3 @@ services:
     volumes:
       - /path/to/local/.reticulum:/home/nonroot/.reticulum
 ```
-
